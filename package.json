@@ -1,0 +1,23 @@
+{
+  "name": "web_prog",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+ "scripts": {
+  "start": "SET NODE_ENV=development && nodemon index.js",
+  "build": "SET NODE_ENV=production && node index.js",
+  "deploy": "SET NODE_ENV=domain && node index.js",
+  "test": "echo \"Error: no test specified\" && exit 1"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^17.2.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
